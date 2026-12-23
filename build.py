@@ -296,7 +296,7 @@ def page(en):
     </dl>
 </div></div>
 <div class="sec flush"><div class="wrap">
-    <h3 class="sub mid">{t("Văn phòng và showroom", "Offices and showroom")}</h3>
+    <h3 class="sub mid">{t("Văn phòng, nhà máy và showroom", "Offices, factory and showroom")}</h3>
     <p class="lead">{t("Khách hàng có thể xem mẫu tại showroom TP. Hồ Chí Minh và làm việc trực tiếp tại văn phòng nhà máy.", "Customers can view samples at our Ho Chi Minh City showroom and work with us directly at the factory office.")}</p>
     <ul class="offices">
 {each(OFFICES, lambda i, r: f'      <li>{img("office-" + r[0], p(r, 1), 320, 310)}<h3>{p(r, 1)}</h3><p>{p(r, 3)}</p></li>')}
