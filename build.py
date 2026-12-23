@@ -11,9 +11,7 @@ NAV = [("tong-quan", "Giới thiệu", "About"), ("san-pham", "Sản phẩm", "P
        ("mang-luoi", "Mạng lưới hoạt động", "Our network"), ("lien-he", "Hợp tác và liên hệ", "Partner with us")]
 
 STATS = [("30+", "30+", "Năm nền tảng VHG Group", "Years of VHG Group foundation"),
-         ("3", "3", "Cơ sở sản xuất", "Production facilities"),
          ("87.000 m²", "87,000 m²", "Tổng diện tích mạng lưới", "Total network area"),
-         ("2", "2", "Quốc gia sản xuất", "Manufacturing countries"),
          ("1.340+", "1,340+", "Lao động sản xuất", "Production workers"),
          ("300+", "300+", "Container mỗi tháng", "Containers per month")]
 
