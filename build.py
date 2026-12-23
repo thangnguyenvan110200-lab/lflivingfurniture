@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 EMAIL, PHONE, TEL = "sales.lf@vhg.vn", "+84 903 289 908", "+84903289908"
 
-NAV = [("tong-quan", "Tổng quan", "Overview"), ("san-pham", "Sản phẩm", "Products"),
+NAV = [("tong-quan", "Giới thiệu", "About"), ("san-pham", "Sản phẩm", "Products"),
        ("giai-phap", "Giải pháp chuỗi cung ứng", "Supply chain solutions"),
        ("nang-luc", "Năng lực và lợi thế cạnh tranh", "Capabilities and strengths"),
        ("mang-luoi", "Mạng lưới hoạt động", "Our network"), ("lien-he", "Hợp tác và liên hệ", "Partner with us")]
@@ -39,6 +39,14 @@ PRODUCTS = [
   "Bộ sưu tập phát triển theo quy cách, phối hợp vật liệu, phụ kiện và nguồn cung.",
   "Collections developed to specification, with coordinated materials, hardware and sourcing.",
   "Giường, sofa, ghế thư giãn, ghế điểm nhấn", "Beds, sofas, lounge chairs, accent chairs")]
+
+VALUES = [
+ ("Lấy khách hàng làm trọng tâm", "Customer focus", "Thấu hiểu nhu cầu và phối hợp giải pháp phù hợp với mục tiêu thương mại của từng đối tác.", "We understand each partner's needs and shape solutions around their commercial goals."),
+ ("Tốc độ", "Speed", "Chủ động phản hồi và phối hợp triển khai công việc kịp thời.", "We respond early and move work forward on time."),
+ ("Chính trực", "Integrity", "Xây dựng niềm tin thông qua sự minh bạch trong quá trình hợp tác.", "We build trust by being transparent throughout the partnership."),
+ ("Trách nhiệm", "Accountability", "Đề cao trách nhiệm về chất lượng, tiến độ và việc thực hiện các yêu cầu đã thống nhất.", "We answer for quality, schedule and the requirements we agree to."),
+ ("Hợp tác", "Collaboration", "Kết nối khách hàng, nhà máy, nhà cung ứng và các đối tác triển khai.", "We connect customers, factories, suppliers and delivery partners."),
+ ("Đổi mới", "Innovation", "Không ngừng cải tiến sản phẩm, quy trình và phương án cung ứng.", "We keep improving products, processes and supply options.")]
 
 # mã ảnh, tên vi, en, dẫn vi, en, danh sách (nhãn vi, nhãn en, nội dung vi, nội dung en)
 SOLUTIONS = [
@@ -202,7 +210,7 @@ def page(en):
 <section class="sec" id="tong-quan">
   <div class="wrap overview">
     <div>
-      <h2>{t("Đối tác sản xuất và chuỗi cung ứng nội thất toàn cầu", "A global furniture manufacturing and supply chain partner")}</h2>
+      <h2>{t("Giới thiệu về VHG Living Furniture", "About VHG Living Furniture")}</h2>
       <p>{t("Thành lập năm 2020, VHG Living Furniture (LF) là đơn vị phát triển chuỗi cung ứng nội thất của VHG Group, kế thừa nền tảng thương mại quốc tế của Tập đoàn từ năm 1993.", "Founded in 2020, VHG Living Furniture (LF) is the furniture supply chain unit of VHG Group, building on the Group's international trading foundation since 1993.")}</p>
       <p>{t("Chúng tôi kết nối nhà bán lẻ, nhà nhập khẩu, nhà phân phối và thương hiệu quốc tế với mạng lưới sản xuất tại Việt Nam và Campuchia.", "We connect international retailers, importers, distributors and brands with a production network in Vietnam and Cambodia.")}</p>
       <p>{t("Thay vì chỉ cung ứng từng sản phẩm riêng lẻ, LF phối hợp chuyên môn kinh doanh, kỹ thuật, phát triển sản phẩm, tìm nguồn cung, quản lý sản xuất, chất lượng và logistics. Khách hàng tiếp cận nhiều năng lực sản xuất thông qua một đầu mối, phù hợp quy cách, khối lượng và mục tiêu thương mại.", "Rather than supplying single products, LF brings together sales, engineering, product development, sourcing, production management, quality and logistics. Customers reach several production capabilities through one contact, matched to their specification, volume and commercial goals.")}</p>
@@ -214,11 +222,17 @@ def page(en):
       <p class="note">{t("Chỉ số tổng hợp toàn mạng lưới, bao gồm VHG Home. Số liệu theo hồ sơ doanh nghiệp hiện có.", "Figures cover the whole network, including VHG Home, and follow current company records.")}</p>
     </div>
   </div>
+  <div class="wrap values">
+    <h3 class="sub mid">{t("Giá trị cốt lõi", "Core values")}</h3>
+    <ul class="grid3 plain">
+{each(VALUES, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
+    </ul>
+  </div>
 </section>
 
 <section class="sec flush" id="san-pham">
   <div class="wrap">
-    <h2 class="mid">{t("Năm nhóm sản phẩm, một đầu mối cung ứng", "Five product groups, one point of supply")}</h2>
+    <h2 class="mid">{t("Sản phẩm", "Products")}</h2>
     <ul class="products">
 {each(PRODUCTS, lambda i, r: f'      <li id="sp-{r[0]}">{img("product-" + r[0], p(r, 1), 1000, 880)}<h3>{p(r, 1)}{"" if en else f"<small lang=en>{r[2]}</small>"}</h3><p>{p(r, 3)}</p><p class="range">{p(r, 5)}</p><a class="ask" href="#lien-he" data-product="{p(r, 1)}">{t("Báo giá", "Quote")} {p(r, 1).lower()}</a></li>')}
     </ul>
@@ -227,7 +241,7 @@ def page(en):
 
 <section id="giai-phap">
 <div class="sec grey"><div class="wrap">
-    <h2 class="mid">{t("Từ yêu cầu đầu tiên đến lô hàng hoàn thiện", "From first enquiry to finished shipment")}</h2>
+    <h2 class="mid">{t("Giải pháp chuỗi cung ứng", "Supply chain solutions")}</h2>
     <p class="lead">{t("Năng lực kỹ thuật, sản xuất, chất lượng và logistics được phối hợp theo từng chương trình.", "Engineering, production, quality and logistics are coordinated for each programme.")}</p>
     <div class="tabs">
       <div class="tablist" role="tablist" aria-label="{t("Giải pháp", "Solutions")}">
@@ -237,7 +251,7 @@ def page(en):
     </div>
 </div></div>
 <div class="sec deep"><div class="wrap">
-    <h3 class="sub">{t("Sáu bước từ yêu cầu đến giao hàng", "Six steps from enquiry to delivery")}</h3>
+    <h3 class="sub">{t("Quy trình hợp tác", "How we work")}</h3>
     <ol class="steps">
 {each(STEPS, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
     </ol>
@@ -246,7 +260,7 @@ def page(en):
 
 <section id="nang-luc">
 <div class="sec"><div class="wrap">
-    <h2 class="mid">{lines(t("Ba cơ sở. Một mạng lưới tích hợp.", "Three facilities. One integrated network."))}</h2>
+    <h2 class="mid">{t("Năng lực sản xuất", "Manufacturing capabilities")}</h2>
     <p class="lead">{t("Các cơ sở tại Việt Nam và Campuchia bổ trợ nhau về năng lực sản xuất, danh mục sản phẩm và nguồn nguyên vật liệu.", "Our sites in Vietnam and Cambodia complement each other in capacity, product range and material supply.")}</p>
     <ul class="plants">
 {each(FACTORIES, lambda i, f: f'      <li>{img("factory-" + f[0], f[1], 400, 464)}<h3>{f[1]}</h3><p class="where">{p(f, 2)}</p><dl><div><dt>{t("Sản phẩm", "Products")}</dt><dd>{p(f, 4)}</dd></div><div><dt>{t("Diện tích", "Area")}</dt><dd>{num(f[6])}</dd></div><div><dt>{t("Lao động", "Workers")}</dt><dd>{f[7]}</dd></div><div><dt>{t("Công suất", "Capacity")}</dt><dd>{f[8]} {t("container/tháng", "containers/month")}</dd></div></dl><p>{p(f, 9)}</p></li>')}
@@ -275,7 +289,7 @@ def page(en):
     </ul>
 </div></div>
 <div class="sec"><div class="wrap">
-    <h3 class="sub mid">{t("Một đầu mối hợp tác, sáu thế mạnh", "One point of contact, six strengths")}</h3>
+    <h3 class="sub mid">{t("Thế mạnh", "Our strengths")}</h3>
     <ul class="grid3 plain">
 {each(WHY, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
     </ul>
@@ -286,7 +300,7 @@ def page(en):
 <div class="port">{img("banner-port", t("Tàu container tại cảng", "Container ship in port"), 2000, 857)}</div>
 <div class="sec"><div class="wrap market">
     <div>
-      <h2>{lines(t("Sản xuất khu vực. Giao hàng quốc tế.", "Made in the region. Delivered worldwide."))}</h2>
+      <h2>{t("Thị trường và logistics", "Markets and logistics")}</h2>
       <p>{t("LF kết nối sản xuất với logistics tích hợp: điều phối đơn hàng, lựa chọn phương án vận chuyển, chuẩn bị chứng từ, đóng container và giao hàng quốc tế.", "LF links production with integrated logistics: order coordination, freight options, documents, container loading and international delivery.")}</p>
       <p>{t("Điều kiện giao hàng có thể thỏa thuận theo từng chương trình:", "Delivery terms can be agreed for each programme:")}</p>
       <ul class="terms"><li>FOB</li><li>CIF</li><li>DDP</li><li>DAP</li></ul>
@@ -309,7 +323,7 @@ def page(en):
 <section class="sec grey" id="lien-he">
   <div class="wrap contact">
     <div>
-      <h2>{t("Gửi yêu cầu, nhận phương án phù hợp", "Send your brief, get the right plan")}</h2>
+      <h2>{t("Liên hệ và báo giá", "Contact and quotes")}</h2>
       <p>{t("Chia sẻ yêu cầu sản phẩm, bản thiết kế, quy cách, dự kiến số lượng, thị trường mục tiêu và thời gian giao hàng để cùng trao đổi về tính khả thi, báo giá và phương án sản xuất.", "Tell us about the product, design, specification, expected quantity, target market and delivery time, and we will discuss feasibility, pricing and production options.")}</p>
       <p class="direct"><a href="mailto:{EMAIL}">{ICON["mail"]}{EMAIL}</a><a href="tel:{TEL}">{ICON["phone"]}{PHONE}</a></p>
       <h3 class="h">{t("Đối tượng hợp tác", "Who we work with")}</h3>
