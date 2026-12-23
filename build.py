@@ -94,15 +94,15 @@ WHY = [
  ("Tối ưu tổng chi phí", "Optimised total cost", "Cân đối phương án sản xuất, vật liệu, đóng gói, kế hoạch container và chất lượng.", "Production, materials, packaging, container planning and quality considered together."),
  ("Kinh nghiệm cung ứng quốc tế", "International supply experience", "Am hiểu quy trình xuất khẩu và yêu cầu của nhà bán lẻ quốc tế.", "Familiar with export procedures and international retailer requirements.")]
 
-# ảnh, tên, nơi vi, en, sản phẩm vi, en, nghìn m², lao động, container/tháng, mô tả vi, en
+# ảnh, tên, nơi vi, en, sản phẩm vi, en, mô tả vi, en
 FACTORIES = [
- ("home", "VHG Home", "Khu công nghiệp Châu Đức, Việt Nam", "Chau Duc Industrial Park, Vietnam", "Nội thất và tủ bếp", "Furniture and kitchen cabinets", 40, "400+", "100+",
+ ("home", "VHG Home", "Khu công nghiệp Châu Đức, Việt Nam", "Chau Duc Industrial Park, Vietnam", "Nội thất và tủ bếp", "Furniture and kitchen cabinets",
   "Nhà máy chủ lực, tập trung vào tủ bếp, tủ lavabo và đồ nội thất gia dụng. Quy trình tích hợp từ gia công, sơn hoàn thiện đến lắp ráp và đóng gói.",
   "Our main factory, focused on kitchen cabinets, vanities and home furniture, with machining, finishing, assembly and packing on one site."),
- ("cambodia", "VHG Cambodia", "Campuchia", "Cambodia", "Nội thất và tủ bếp", "Furniture and kitchen cabinets", 33, "760+", "100+",
+ ("cambodia", "VHG Cambodia", "Campuchia", "Cambodia", "Nội thất và tủ bếp", "Furniture and kitchen cabinets",
   "Bổ trợ cho mạng lưới đa quốc gia, tăng khả năng lựa chọn phương án sản xuất theo từng chương trình.",
   "Complements the multi-country network and widens the production options for each programme."),
- ("plywood", "VHG Plywood Cambodia", "Campuchia", "Cambodia", "Ván ép", "Plywood", 14, "180+", "100+",
+ ("plywood", "VHG Plywood Cambodia", "Campuchia", "Cambodia", "Ván ép", "Plywood",
   "Cung ứng nguyên vật liệu cho nhà sản xuất nội thất, các chương trình tủ bếp và ứng dụng phù hợp yêu cầu kỹ thuật.",
   "Material supply for furniture makers, kitchen cabinet programmes and other suitable applications.")]
 
@@ -155,7 +155,6 @@ def page(en):
     each = lambda rows, f: "\n".join(f(i, r) for i, r in enumerate(rows))
     langs = f'''<nav class="lang" aria-label="{t("Ngôn ngữ", "Language")}"><a href="index.html" lang="vi"{"" if en else ' aria-current="true"'}>VN</a><a href="en.html" lang="en"{' aria-current="true"' if en else ""}>EN</a></nav>'''
     lines = lambda x: " ".join(f"<span>{q.strip()}.</span>" for q in x.split(".") if q.strip())   # mỗi câu một dòng
-    num = lambda n: f"{n},000 m²" if en else f"{n}.000 m²"
     title = t("VHG Living Furniture | Sản xuất và chuỗi cung ứng nội thất toàn cầu", "VHG Living Furniture | Global furniture manufacturing and supply")
     desc = t("Đối tác sản xuất và chuỗi cung ứng nội thất tại Việt Nam và Campuchia: ván ép, tủ bếp, tủ lavabo, nội thất tủ kệ, phòng ngủ và phòng khách, OEM/ODM.",
              "Furniture manufacturing and supply chain partner in Vietnam and Cambodia: plywood, kitchen cabinets, vanities, case goods, bed and living room furniture, OEM/ODM.")
@@ -263,7 +262,7 @@ def page(en):
     <h2 class="mid">{t("Năng lực sản xuất", "Manufacturing capabilities")}</h2>
     <p class="lead">{t("Các cơ sở tại Việt Nam và Campuchia bổ trợ nhau về năng lực sản xuất, danh mục sản phẩm và nguồn nguyên vật liệu.", "Our sites in Vietnam and Cambodia complement each other in capacity, product range and material supply.")}</p>
     <ul class="plants">
-{each(FACTORIES, lambda i, f: f'      <li>{img("factory-" + f[0], f[1], 400, 464)}<h3>{f[1]}</h3><p class="where">{p(f, 2)}</p><dl><div><dt>{t("Sản phẩm", "Products")}</dt><dd>{p(f, 4)}</dd></div><div><dt>{t("Diện tích", "Area")}</dt><dd>{num(f[6])}</dd></div><div><dt>{t("Lao động", "Workers")}</dt><dd>{f[7]}</dd></div><div><dt>{t("Công suất", "Capacity")}</dt><dd>{f[8]} {t("container/tháng", "containers/month")}</dd></div></dl><p>{p(f, 9)}</p></li>')}
+{each(FACTORIES, lambda i, f: f'      <li>{img("factory-" + f[0], f[1], 400, 464)}<h3>{f[1]}</h3><p class="where">{p(f, 2)}</p><dl><div><dt>{t("Sản phẩm", "Products")}</dt><dd>{p(f, 4)}</dd></div></dl><p>{p(f, 6)}</p></li>')}
     </ul>
     <figure class="wide">{img("factory-cnc", t("Máy CNC gia công gỗ trong xưởng sản xuất", "CNC machine cutting wood in a workshop"), 2000, 1000)}<figcaption class="note">{t("Ảnh minh họa", "Illustrative image")}</figcaption></figure>
     <div class="home">
