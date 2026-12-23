@@ -6,10 +6,9 @@ ROOT = Path(__file__).parent
 EMAIL, PHONE, TEL = "sales.lf@vhg.vn", "+84 903 289 908", "+84903289908"
 
 NAV = [("tong-quan", "Tổng quan", "Overview"), ("san-pham", "Sản phẩm", "Products"),
-       ("giai-phap", "Giải pháp", "Solutions"), ("quy-trinh", "Quy trình hợp tác", "How we work"),
-       ("nang-luc", "Năng lực sản xuất", "Manufacturing"), ("chat-luong", "Quản trị chất lượng", "Quality"),
-       ("thi-truong", "Thị trường và logistics", "Markets and logistics"),
-       ("van-phong", "Văn phòng và phòng trưng bày", "Offices and showroom"), ("dinh-huong", "Định hướng phát triển", "Direction"), ("lien-he", "Liên hệ", "Contact")]
+       ("giai-phap", "Giải pháp chuỗi cung ứng", "Supply chain solutions"),
+       ("nang-luc", "Năng lực và lợi thế cạnh tranh", "Capabilities and strengths"),
+       ("mang-luoi", "Mạng lưới hoạt động", "Our network"), ("lien-he", "Hợp tác và liên hệ", "Partner with us")]
 
 STATS = [("30+", "30+", "Năm nền tảng VHG Group", "Years of VHG Group foundation"),
          ("3", "3", "Cơ sở sản xuất", "Production facilities"),
@@ -41,19 +40,6 @@ PRODUCTS = [
   "Collections developed to specification, with coordinated materials, hardware and sourcing.",
   "Giường, sofa, ghế thư giãn, ghế điểm nhấn", "Beds, sofas, lounge chairs, accent chairs")]
 
-VALUES = [
- ("Lấy khách hàng làm trọng tâm", "Customer focus", "Thấu hiểu nhu cầu và phối hợp giải pháp phù hợp với mục tiêu thương mại của từng đối tác.", "We understand each partner's needs and shape solutions around their commercial goals."),
- ("Tốc độ", "Speed", "Chủ động phản hồi và phối hợp triển khai công việc kịp thời.", "We respond early and move work forward on time."),
- ("Chính trực", "Integrity", "Xây dựng niềm tin thông qua sự minh bạch trong quá trình hợp tác.", "We build trust by being transparent throughout the partnership."),
- ("Trách nhiệm", "Accountability", "Đề cao trách nhiệm về chất lượng, tiến độ và việc thực hiện các yêu cầu đã thống nhất.", "We answer for quality, schedule and the requirements we agree to."),
- ("Hợp tác", "Collaboration", "Kết nối khách hàng, nhà máy, nhà cung ứng và các đối tác triển khai.", "We connect customers, factories, suppliers and delivery partners."),
- ("Đổi mới", "Innovation", "Không ngừng cải tiến sản phẩm, quy trình và phương án cung ứng.", "We keep improving products, processes and supply options.")]
-
-PHILO = [
- ("Nhanh", "Fast", "Phản hồi nhanh từ tiếp nhận yêu cầu, báo giá, phát triển mẫu đến triển khai đơn hàng; chủ động xử lý những thay đổi trong quá trình sản xuất.", "Quick responses from enquiry and quotation to sampling and order execution, with changes handled as production runs."),
- ("Tinh gọn", "Lean", "Kết nối mạng lưới sản xuất và chuỗi cung ứng, giảm các khâu trung gian không cần thiết; tối ưu thời gian, nguồn lực và tiến độ.", "A connected production network and supply chain, with fewer unnecessary intermediaries and better use of time and resources."),
- ("Tối ưu chi phí", "Low cost", "Cân đối vật liệu, phương án sản xuất, đóng gói và vận chuyển nhằm tối ưu tổng chi phí, đồng thời duy trì chất lượng theo yêu cầu.", "Materials, production, packaging and freight balanced to optimise total cost while holding the required quality.")]
-
 # mã ảnh, tên vi, en, dẫn vi, en, danh sách (nhãn vi, nhãn en, nội dung vi, nội dung en)
 SOLUTIONS = [
  ("manufacturing", "Sản xuất và quản trị chất lượng", "Manufacturing and quality management",
@@ -79,7 +65,6 @@ SOLUTIONS = [
  ("logistics", "Logistics và xuất khẩu", "Logistics and export",
   "Phối hợp vận chuyển, thủ tục xuất khẩu và giao hàng quốc tế.",
   "Freight, export procedures and international delivery, coordinated together.", [
-  ("Điều kiện giao hàng", "Delivery terms", "Hỗ trợ FOB, CIF, DDP và DAP.", "FOB, CIF, DDP and DAP supported."),
   ("Gom hàng và tối ưu container", "Consolidation", "Sắp xếp đơn hàng, lập kế hoạch đóng container.", "Order consolidation and container optimisation."),
   ("Chứng từ và tuân thủ", "Documents and compliance", "Hỗ trợ chứng từ, nhãn hàng và yêu cầu tuân thủ.", "Support with documentation, labelling and compliance."),
   ("Kinh nghiệm thị trường Hoa Kỳ", "US market experience", "Thủ tục nhập khẩu, hải quan và yêu cầu của nhà bán lẻ.", "Import, customs and retailer requirements.")])]
@@ -94,12 +79,12 @@ STEPS = [
  ("Xuất khẩu và giao hàng", "Export and delivery", "Xác nhận đóng gói, chứng từ, kế hoạch đóng container, vận chuyển và phối hợp hỗ trợ sau giao hàng.", "Confirm packing, documents, container loading and freight, and coordinate after-delivery support.")]
 
 WHY = [
- ("Sản xuất đa quốc gia", "Multi-country production", "Ba cơ sở tại Việt Nam và Campuchia mang đến lựa chọn về công suất, sản phẩm và nguyên vật liệu.", "Three facilities in Vietnam and Cambodia give you options on capacity, products and materials."),
- ("Một đầu mối tích hợp", "One point of contact", "Kết nối yêu cầu, phát triển sản phẩm, sản xuất, kiểm tra và giao hàng qua một đầu mối.", "Requirements, development, production, inspection and delivery run through one contact."),
- ("Phát triển theo yêu cầu", "Built to your brief", "Phối hợp kỹ thuật, mẫu thử, hoàn thiện và đóng gói cho chương trình OEM/ODM.", "Engineering, samples, finishes and packaging coordinated for OEM/ODM programmes."),
+ ("Sản xuất đa quốc gia", "Multi-country production", "Nhiều lựa chọn về công suất, sản phẩm và nguyên vật liệu.", "More options on capacity, products and materials."),
+ ("Một đầu mối tích hợp", "One integrated contact", "Kết nối yêu cầu, phát triển sản phẩm, sản xuất, kiểm tra và giao hàng.", "Requirements, development, production, inspection and delivery connected."),
+ ("Phát triển theo yêu cầu", "Built to your brief", "Phối hợp kỹ thuật, mẫu thử, hoàn thiện và đóng gói.", "Engineering, samples, finishes and packaging coordinated."),
  ("Đa dạng sản phẩm và vật liệu", "Broad range", "Năm nhóm từ ván ép đến nội thất hoàn thiện, kết hợp phù hợp từng chương trình.", "Five groups, from plywood to finished furniture, combined to suit each programme."),
  ("Tối ưu tổng chi phí", "Optimised total cost", "Cân đối phương án sản xuất, vật liệu, đóng gói, kế hoạch container và chất lượng.", "Production, materials, packaging, container planning and quality considered together."),
- ("Kinh nghiệm cung ứng quốc tế", "International supply experience", "Am hiểu thủ tục nhập khẩu, hải quan Hoa Kỳ và yêu cầu của nhà bán lẻ; điều phối chứng từ và logistics theo điều kiện thương mại đã thống nhất.", "Familiar with US import, customs and retailer requirements, with documents and logistics coordinated under the agreed terms.")]
+ ("Kinh nghiệm cung ứng quốc tế", "International supply experience", "Am hiểu quy trình xuất khẩu và yêu cầu của nhà bán lẻ quốc tế.", "Familiar with export procedures and international retailer requirements.")]
 
 # ảnh, tên, nơi vi, en, sản phẩm vi, en, nghìn m², lao động, container/tháng, mô tả vi, en
 FACTORIES = [
@@ -116,7 +101,7 @@ FACTORIES = [
 OFFICES = [
  ("hanoi", "Trụ sở chính Hà Nội", "Hanoi head office", "Tầng 12, Century Tower, 458 Minh Khai, phường Vĩnh Tuy, Hà Nội", "12th Floor, Century Tower, 458 Minh Khai, Vinh Tuy Ward, Hanoi, Vietnam"),
  ("hcm", "Văn phòng TP. Hồ Chí Minh", "Ho Chi Minh City office", "Tầng 8, VRG Building, 177 Hai Bà Trưng, phường Xuân Hòa, TP. Hồ Chí Minh", "8th Floor, VRG Building, 177 Hai Ba Trung, Xuan Hoa Ward, Ho Chi Minh City, Vietnam"),
- ("showroom", "Phòng trưng bày TP. Hồ Chí Minh", "Ho Chi Minh City showroom", "22/166B, hẻm 210, đường số 11, phường Thủ Đức, TP. Hồ Chí Minh", "22/166B, Alley 210, Street No. 11, Thu Duc Ward, Ho Chi Minh City, Vietnam"),
+ ("showroom", "Showroom TP. Hồ Chí Minh", "Ho Chi Minh City showroom", "22/166B, hẻm 210, đường số 11, phường Thủ Đức, TP. Hồ Chí Minh", "22/166B, Alley 210, Street No. 11, Thu Duc Ward, Ho Chi Minh City, Vietnam"),
  ("factory", "Văn phòng nhà máy Châu Đức", "Chau Duc factory office", "Lô 26, Khu công nghiệp Châu Đức, Việt Nam", "Lot 26, Chau Duc Industrial Park, Vietnam")]
 
 
@@ -133,7 +118,7 @@ QC = [
  ("Sẵn sàng xuất khẩu", "Export readiness", "Xác nhận bao bì, nhãn, chứng từ và kế hoạch đóng container.", "Confirm packaging, labels, documents and the loading plan.")]
 
 MARKETS = [
- ("Việt Nam", "Vietnam", "Điều phối kinh doanh, văn phòng, phòng trưng bày, kỹ thuật và sản xuất.", "Sales coordination, offices, showroom, engineering and production."),
+ ("Việt Nam", "Vietnam", "Điều phối kinh doanh, văn phòng, showroom, kỹ thuật và sản xuất.", "Sales coordination, offices, showroom, engineering and production."),
  ("Campuchia", "Cambodia", "Mạng lưới sản xuất nội thất, tủ bếp và ván ép.", "Furniture, kitchen cabinet and plywood production."),
  ("Hoa Kỳ", "United States", "Thị trường bán lẻ trọng điểm, hỗ trợ khách hàng tại California.", "Key retail market, with customer support in California."),
  ("Châu Âu", "Europe", "Thị trường xuất khẩu và hợp tác thương mại.", "Export market and trade partnerships."),
@@ -240,17 +225,8 @@ def page(en):
   </div>
 </section>
 
-<section class="sec grey">
-  <div class="wrap">
-    <h2 class="mid">{t("Một đầu mối hợp tác, sáu thế mạnh", "One point of contact, six strengths")}</h2>
-    <ul class="grid3 plain">
-{each(WHY, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
-    </ul>
-  </div>
-</section>
-
-<section class="sec" id="giai-phap">
-  <div class="wrap">
+<section id="giai-phap">
+<div class="sec grey"><div class="wrap">
     <h2 class="mid">{t("Từ yêu cầu đầu tiên đến lô hàng hoàn thiện", "From first enquiry to finished shipment")}</h2>
     <p class="lead">{t("Năng lực kỹ thuật, sản xuất, chất lượng và logistics được phối hợp theo từng chương trình.", "Engineering, production, quality and logistics are coordinated for each programme.")}</p>
     <div class="tabs">
@@ -259,20 +235,17 @@ def page(en):
       </div>
 {each(SOLUTIONS, lambda i, r: f'      <div class="pane" role="tabpanel" id="pane{i}" aria-labelledby="tab{i}"{"" if i == 0 else " hidden"}>{img("solution-" + r[0], p(r, 1), 1400, 1000)}<p>{p(r, 3)}</p><ul class="pts">' + "".join(f"<li><b>{p(x, 0)}</b> {p(x, 2)}</li>" for x in r[5]) + '</ul></div>')}
     </div>
-  </div>
-</section>
-
-<section class="sec deep" id="quy-trinh">
-  <div class="wrap">
-    <h2>{t("Sáu bước hợp tác", "Six steps of working together")}</h2>
+</div></div>
+<div class="sec deep"><div class="wrap">
+    <h3 class="sub">{t("Sáu bước từ yêu cầu đến giao hàng", "Six steps from enquiry to delivery")}</h3>
     <ol class="steps">
 {each(STEPS, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
     </ol>
-  </div>
+</div></div>
 </section>
 
-<section class="sec" id="nang-luc">
-  <div class="wrap">
+<section id="nang-luc">
+<div class="sec"><div class="wrap">
     <h2 class="mid">{lines(t("Ba cơ sở. Một mạng lưới tích hợp.", "Three facilities. One integrated network."))}</h2>
     <p class="lead">{t("Các cơ sở tại Việt Nam và Campuchia bổ trợ nhau về năng lực sản xuất, danh mục sản phẩm và nguồn nguyên vật liệu.", "Our sites in Vietnam and Cambodia complement each other in capacity, product range and material supply.")}</p>
     <ul class="plants">
@@ -291,23 +264,27 @@ def page(en):
 {each(EQUIP, lambda i, r: f'        <div><h4>{p(r, 0)}</h4><ul>' + "".join(f"<li>{x}</li>" for x in p(r, 2)) + '</ul></div>')}
       </div>
     </div>
-  </div>
-</section>
-
-<section class="sec grey" id="chat-luong">
-  <div class="wrap">
-    <h2 class="mid">{lines(t("Chất lượng nhất quán. Cung ứng có trách nhiệm.", "Consistent quality. Responsible supply."))}</h2>
+</div></div>
+<div class="sec grey"><div class="wrap">
+    <h3 class="sub mid">{lines(t("Chất lượng nhất quán. Cung ứng có trách nhiệm.", "Consistent quality. Responsible supply."))}</h3>
     <ol class="qc">
 {each(QC, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
     </ol>
     <ul class="grid3 plain sustain">
 {each(SUSTAIN, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
     </ul>
-  </div>
+</div></div>
+<div class="sec"><div class="wrap">
+    <h3 class="sub mid">{t("Một đầu mối hợp tác, sáu thế mạnh", "One point of contact, six strengths")}</h3>
+    <ul class="grid3 plain">
+{each(WHY, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
+    </ul>
+</div></div>
 </section>
 
-<section class="sec" id="thi-truong">
-  <div class="wrap market">
+<section id="mang-luoi">
+<div class="port">{img("banner-port", t("Tàu container tại cảng", "Container ship in port"), 2000, 857)}</div>
+<div class="sec"><div class="wrap market">
     <div>
       <h2>{lines(t("Sản xuất khu vực. Giao hàng quốc tế.", "Made in the region. Delivered worldwide."))}</h2>
       <p>{t("LF kết nối sản xuất với logistics tích hợp: điều phối đơn hàng, lựa chọn phương án vận chuyển, chuẩn bị chứng từ, đóng container và giao hàng quốc tế.", "LF links production with integrated logistics: order coordination, freight options, documents, container loading and international delivery.")}</p>
@@ -317,48 +294,25 @@ def page(en):
     <dl class="places">
 {each(MARKETS, lambda i, r: f'      <div><dt>{p(r, 0)}</dt><dd>{p(r, 2)}</dd></div>')}
     </dl>
-  </div>
-</section>
-
-<section class="sec flush" id="van-phong">
-  <div class="wrap">
-    <h2 class="mid">{t("Đội ngũ tại chỗ, gần nhà máy và khách hàng", "A local team, close to factories and customers")}</h2>
-    <p class="lead">{t("Khách hàng có thể xem mẫu tại phòng trưng bày TP. Hồ Chí Minh và làm việc trực tiếp tại văn phòng nhà máy.", "Customers can view samples at our Ho Chi Minh City showroom and work with us directly at the factory office.")}</p>
+</div></div>
+<div class="sec flush"><div class="wrap">
+    <h3 class="sub mid">{t("Văn phòng và showroom", "Offices and showroom")}</h3>
+    <p class="lead">{t("Khách hàng có thể xem mẫu tại showroom TP. Hồ Chí Minh và làm việc trực tiếp tại văn phòng nhà máy.", "Customers can view samples at our Ho Chi Minh City showroom and work with us directly at the factory office.")}</p>
     <ul class="offices">
 {each(OFFICES, lambda i, r: f'      <li>{img("office-" + r[0], p(r, 1), 320, 310)}<h3>{p(r, 1)}</h3><p>{p(r, 3)}</p></li>')}
     </ul>
-    <p class="mid"><a class="btn dark" href="#lien-he" data-product="{t("Đặt lịch xem phòng trưng bày", "Showroom visit")}">{t("Đặt lịch xem phòng trưng bày", "Book a showroom visit")}</a></p>
-  </div>
+    <p class="mid us">{t("Địa chỉ tại Hoa Kỳ", "United States address")}: 401 S. Figueroa Street, Wilmington, CA 90744</p>
+    <p class="mid"><a class="btn dark" href="#lien-he" data-product="{t("Đặt lịch xem showroom", "Showroom visit")}">{t("Đặt lịch xem showroom", "Book a showroom visit")}</a></p>
+</div></div>
 </section>
 
-<section class="sec grey" id="dinh-huong">
-  <div class="wrap">
-    <h2 class="mid">{t("Định hướng phát triển", "Our direction")}</h2>
-    <p class="lead">{t("Phát huy mạng lưới sản xuất tại Việt Nam và Campuchia, phát triển ngành hàng nội thất chiến lược, mở rộng nguồn nguyên vật liệu và nâng cao năng lực phát triển sản phẩm, quản lý chất lượng và cung ứng quốc tế.", "Build on the production network in Vietnam and Cambodia, grow strategic furniture categories, widen material sourcing, and strengthen product development, quality management and international supply.")}</p>
-    <figure class="wide">{img("direction", t("Phòng khách với sofa và bàn trà gỗ", "Living room with a sofa and wood coffee tables"), 2000, 860)}</figure>
-    <div class="two">
-      <div><h3 class="h">{t("Tầm nhìn", "Vision")}</h3><p>{t("Trở thành đối tác chiến lược đáng tin cậy trong chuỗi cung ứng nội thất toàn cầu, phát huy năng lực sản xuất khu vực Đông Nam Á và kiến tạo quan hệ hợp tác quốc tế dài hạn.", "To be a trusted strategic partner in the global furniture supply chain, drawing on Southeast Asian manufacturing and building long-term international partnerships.")}</p><p class="say">{t("Đồng hành cùng đối tác toàn cầu, nâng tầm năng lực sản xuất Việt Nam.", "Partnering with global allies, empowering Vietnamese manufacturing capabilities.")}</p></div>
-      <div><h3 class="h">{t("Sứ mệnh", "Mission")}</h3><p>{t("Mang đến giá trị lâu dài cho khách hàng nội thất thông qua phát triển sản phẩm, sản xuất cạnh tranh, quản trị chất lượng và giải pháp cung ứng linh hoạt.", "To bring lasting value to furniture customers through product development, competitive manufacturing, quality management and flexible supply solutions.")}</p><p class="say">{t("VHG thúc đẩy thương mại toàn cầu thông qua sự tích hợp.", "VHG exists to empower global trade through integration.")}</p></div>
-    </div>
-    <ul class="philo">
-{each(PHILO, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
-    </ul>
-    <h3 class="h mid">{t("Sáu giá trị cốt lõi", "Six core values")}</h3>
-    <ul class="grid3 plain">
-{each(VALUES, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
-    </ul>
-  </div>
-</section>
-
-<section class="port">{img("banner-port", t("Tàu container tại cảng", "Container ship in port"), 2000, 857)}</section>
-
-<section class="sec" id="lien-he">
+<section class="sec grey" id="lien-he">
   <div class="wrap contact">
     <div>
-      <h2>{t("Yêu cầu báo giá", "Request a quote")}</h2>
+      <h2>{t("Gửi yêu cầu, nhận phương án phù hợp", "Send your brief, get the right plan")}</h2>
       <p>{t("Chia sẻ yêu cầu sản phẩm, bản thiết kế, quy cách, dự kiến số lượng, thị trường mục tiêu và thời gian giao hàng để cùng trao đổi về tính khả thi, báo giá và phương án sản xuất.", "Tell us about the product, design, specification, expected quantity, target market and delivery time, and we will discuss feasibility, pricing and production options.")}</p>
       <p class="direct"><a href="mailto:{EMAIL}">{ICON["mail"]}{EMAIL}</a><a href="tel:{TEL}">{ICON["phone"]}{PHONE}</a></p>
-      <h3 class="h">{t("Cơ hội hợp tác", "Who we work with")}</h3>
+      <h3 class="h">{t("Đối tượng hợp tác", "Who we work with")}</h3>
       <dl class="places">
 {each(PARTNERS, lambda i, r: f'        <div><dt>{p(r, 0)}</dt><dd>{p(r, 2)}</dd></div>')}
       </dl>
@@ -366,7 +320,7 @@ def page(en):
     <form id="rfq" data-to="{EMAIL}" data-subject="{t("Yêu cầu báo giá", "Quote request")}">
       <label for="f-name">{t("Họ và tên", "Full name")}<input id="f-name" name="name" autocomplete="name" required></label>
       <label for="f-company">{t("Công ty", "Company")}<input id="f-company" name="company" autocomplete="organization"></label>
-      <label for="f-product">{t("Sản phẩm quan tâm", "Product of interest")}<select id="f-product" name="product">{"".join(f"<option>{p(r, 1)}</option>" for r in PRODUCTS)}<option>{t("Nhiều nhóm sản phẩm", "Several product groups")}</option><option>{t("Đặt lịch xem phòng trưng bày", "Showroom visit")}</option></select></label>
+      <label for="f-product">{t("Sản phẩm quan tâm", "Product of interest")}<select id="f-product" name="product">{"".join(f"<option>{p(r, 1)}</option>" for r in PRODUCTS)}<option>{t("Nhiều nhóm sản phẩm", "Several product groups")}</option><option>{t("Đặt lịch xem showroom", "Showroom visit")}</option></select></label>
       <label for="f-qty">{t("Số lượng dự kiến", "Expected quantity")}<input id="f-qty" name="qty"></label>
       <label for="f-market">{t("Thị trường mục tiêu", "Target market")}<input id="f-market" name="market"></label>
       <label for="f-time">{t("Thời gian giao hàng", "Delivery time")}<input id="f-time" name="time"></label>
@@ -388,7 +342,7 @@ def page(en):
     <div>
       <h2>{t("Liên hệ", "Contact")}</h2>
       <p>Email: <a href="mailto:{EMAIL}">{EMAIL}</a><br>{t("Điện thoại", "Phone")}: <a href="tel:{TEL}">{PHONE}</a><br>Website: <a href="{t("https://www.vhg.vn/vi/living-furniture", "https://www.vhg.vn")}">www.vhg.vn</a></p>
-      <p>{t("Việt Nam", "Vietnam")}: <a href="#van-phong">{t("Hà Nội, TP. Hồ Chí Minh, Châu Đức", "Hanoi, Ho Chi Minh City, Chau Duc")}</a><br>{t("Hoa Kỳ", "United States")}: 401 S. Figueroa Street, Wilmington, CA 90744</p>
+      <p>{t("Việt Nam", "Vietnam")}: <a href="#mang-luoi">{t("Hà Nội, TP. Hồ Chí Minh, Châu Đức", "Hanoi, Ho Chi Minh City, Chau Duc")}</a><br>{t("Hoa Kỳ", "United States")}: 401 S. Figueroa Street, Wilmington, CA 90744</p>
     </div>
     <nav aria-label="{t("Liên kết nhanh", "Quick links")}">
       <h2>{t("Liên kết nhanh", "Quick links")}</h2>

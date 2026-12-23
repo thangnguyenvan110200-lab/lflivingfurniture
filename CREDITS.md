@@ -18,5 +18,4 @@ Logo: website chính thức VHG Living Furniture (vhg.vn). Phông chữ Montserr
 | solution-logistics.jpg | Junseong Lee | https://unsplash.com/photos/WKMOPVvlLvo |
 | factory-cnc.jpg | Helena Lopes | https://unsplash.com/photos/okI5SSlYAvM |
 | product-vanity.jpg | Zac Gudakov | https://unsplash.com/photos/FPim6ZLM6fc |
-| direction.jpg | Sherzod Gulomov | https://unsplash.com/photos/P0q_HK_-GGM |
 | banner-port.jpg | Andy Li | https://unsplash.com/photos/CpsTAUPoScw |

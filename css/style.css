@@ -103,7 +103,6 @@ small{font-size:15px;font-weight:500;color:var(--soft);margin-left:10px;white-sp
 .offices img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r);margin-bottom:14px}
 .offices h3{font-size:18px;margin-bottom:4px}.offices p{font-size:15px}
 .pts{margin-top:16px}.pts li{padding:10px 0;border-top:1px solid var(--line)}.pts b{color:var(--deep);display:block}
-.say{margin-top:14px;font-weight:700;color:var(--deep)}
 .where{color:var(--soft);font-size:15px}
 .wide{margin:36px 0 48px}.wide img{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:var(--r)}
 .home{display:grid;grid-template-columns:1fr 1fr;gap:40px 60px}
@@ -128,10 +127,6 @@ h4{font-size:18px;color:var(--deep);margin-bottom:4px}
 .terms li{border:2px solid var(--teal);color:var(--teal);font-weight:700;border-radius:10px;padding:9px 20px}
 .places div{padding:16px 0;border-bottom:1px solid var(--line)}.places div:first-child{padding-top:0}.places div:last-child{border:0}
 .places dt{font-weight:700;color:var(--deep);font-size:19px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:32px 60px}
-.philo{display:grid;grid-template-columns:repeat(3,1fr);margin:52px 0 60px;background:var(--deep);color:#dcebe9;border-radius:var(--r)}
-.philo li{padding:34px 32px}.philo li+li{border-left:1px solid #ffffff2e}
-.philo h3{color:var(--mint);font-size:26px;margin-bottom:8px}
 .port{border-bottom:12px solid;border-image:linear-gradient(90deg,var(--teal),var(--mid),var(--mint)) 1}
 .port img{width:100%;height:clamp(240px,38vw,520px);object-fit:cover}
 .direct{display:flex;flex-wrap:wrap;gap:6px 30px;margin:22px 0 40px}
@@ -150,7 +145,7 @@ footer{background:var(--deep);color:#dcebe9;padding:60px 0 32px;font-size:16px}
 .foot img{height:78px;width:auto;margin-bottom:18px}
 .foot h2{font-size:19px;color:#fff;margin-bottom:12px}
 .foot p+p{margin-top:12px}.foot a{text-decoration:none}.foot a:hover{text-decoration:underline}
-.foot nav ul{columns:2;column-gap:24px}.foot nav a{display:block;padding:4px 0}
+.foot nav a{display:block;padding:4px 0}
 .legal{grid-column:1/-1;border-top:1px solid #ffffff2e;padding-top:22px;font-size:14px}
 .dock{display:none}
 .totop{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--teal);color:#fff;box-shadow:0 0 0 2px #fff;opacity:0;pointer-events:none;transition:opacity .2s}
@@ -176,9 +171,9 @@ footer{background:var(--deep);color:#dcebe9;padding:60px 0 32px;font-size:16px}
 body{font-size:16px;padding-bottom:56px}
 .wrap,.panel .in{width:calc(100% - 40px)}
 .bar{height:66px}.logo img{height:44px}.quote{display:none}html{scroll-padding-top:70px}
-.grid3,.steps,.qc,.two,.philo,.foot,form{grid-template-columns:1fr}
+.grid3,.steps,.qc,.foot,form{grid-template-columns:1fr}
+.qc{gap:8px}
 .grid3,.steps{gap:32px}.products{gap:36px}.products li:nth-child(n){grid-column:1/-1}.products li:nth-child(n) img{aspect-ratio:3/2}
-.philo li+li{border-left:0;border-top:1px solid #ffffff2e}.philo li{padding:26px 24px}
 .lead{text-align:left;margin-bottom:28px}
 .plants{grid-template-columns:1fr;gap:44px}.offices{gap:28px 16px}.offices h3{font-size:16px}
 .wide img{aspect-ratio:4/3}
@@ -192,3 +187,7 @@ form{padding:24px 20px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 figcaption{margin-top:8px}
+.sub{font-size:clamp(23px,2.4vw,30px);line-height:1.25;color:var(--teal);margin-bottom:22px}.sub span{display:inline-block}
+.sub.mid+.lead{margin-top:-6px}
+#lien-he form{background:#fff}
+.us{margin:-8px 0 26px;color:var(--soft)}
