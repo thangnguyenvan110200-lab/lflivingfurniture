@@ -266,7 +266,7 @@ def page(en):
     </div>
 </div></div>
 <div class="sec grey"><div class="wrap">
-    <h3 class="sub mid">{lines(t("Chất lượng nhất quán. Cung ứng có trách nhiệm.", "Consistent quality. Responsible supply."))}</h3>
+    <h3 class="sub mid">{t("Quản trị chất lượng", "Quality management")}</h3>
     <ol class="qc">
 {each(QC, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
     </ol>
