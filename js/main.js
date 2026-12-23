@@ -39,6 +39,9 @@
     hint.textContent = hint.dataset.opened;
     location.href = 'mailto:' + form.dataset.to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text());
   });
+  // Bấm báo giá ở nhóm nào thì form chọn sẵn nhóm đó
+  document.querySelectorAll('[data-product]').forEach(a =>
+    a.addEventListener('click', () => { $('f-product').value = a.dataset.product; }));
   $('copy').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(text()); hint.textContent = hint.dataset.copied; }
     catch { hint.textContent = hint.dataset.opened; }

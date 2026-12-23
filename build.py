@@ -18,25 +18,28 @@ STATS = [("30+", "30+", "Năm nền tảng VHG Group", "Years of VHG Group found
          ("1.340+", "1,340+", "Lao động sản xuất", "Production workers"),
          ("300+", "300+", "Container mỗi tháng", "Containers per month")]
 
+# mã ảnh, tên vi, tên en, mô tả vi, mô tả en, dòng sản phẩm vi, dòng sản phẩm en
 PRODUCTS = [
+ ("plywood", "Ván ép", "Plywood",
+  "Sản xuất tại VHG Plywood Cambodia, cung ứng theo quy cách kỹ thuật cho nhà sản xuất nội thất, chương trình tủ bếp và đơn hàng số lượng lớn.",
+  "Made at VHG Plywood Cambodia and supplied to technical specification for furniture makers, kitchen cabinet programmes and volume orders.",
+  "Ván ép, cấu kiện thân tủ; phối hợp nguồn cung MDF và ván dăm", "Plywood and cabinet box components, with MDF and particleboard sourcing"),
  ("kitchen", "Tủ bếp", "Kitchen cabinets",
-  "Tủ hoàn chỉnh, hệ thống tủ, cánh tủ, mặt ngăn kéo, thân tủ, khung và các cấu kiện; phát triển theo yêu cầu hoặc nhãn riêng.",
-  "Complete cabinets, cabinet systems, doors, drawer fronts, boxes, frames and components, built to order or under private label."),
- ("vanity", "Tủ lavabo", "Bathroom vanities",
-  "Bộ sưu tập tủ độc lập, tủ đôi, sản phẩm tháo lắp; tùy chỉnh kích thước, vật liệu, hoàn thiện và đóng gói.",
-  "Freestanding, double and ready-to-assemble collections with custom sizes, materials, finishes and packaging."),
- ("storage", "Nội thất lưu trữ và đồ gia dụng", "Storage and home furniture",
-  "Tủ lưu trữ, tủ thấp, các sản phẩm nội thất điểm nhấn và danh mục bán lẻ.",
-  "Storage cabinets, low cabinets, accent furniture and retail ranges."),
- ("bedroom", "Nội thất phòng ngủ và phòng khách", "Bedroom and living room",
-  "Phát triển bộ sưu tập và sản phẩm theo quy cách, phối hợp vật liệu, phụ kiện và nguồn cung.",
-  "Collections and products developed to specification, with coordinated materials, hardware and sourcing."),
- ("panel", "Nguyên vật liệu và cấu kiện", "Materials and components",
-  "Cung ứng ván ép, MDF, ván dăm và cấu kiện thân tủ theo quy cách kỹ thuật, kể cả đơn hàng số lượng lớn.",
-  "Plywood, MDF, particleboard and cabinet box components to technical specification, including volume orders."),
- ("project", "Giải pháp dự án", "Project supply",
-  "Nội thất và nguyên vật liệu đồng bộ cho dự án nhà ở, lưu trú và công trình: hệ tủ, thân tủ, phào chỉ, gom hàng và kế hoạch giao hàng.",
-  "Coordinated furniture and materials for residential, hospitality and construction projects: cabinetry, boxes, mouldings, consolidation and delivery planning.")]
+  "Sản phẩm hoàn chỉnh hoặc cấu kiện, phát triển theo yêu cầu hoặc nhãn riêng, từ kỹ thuật và mẫu đến đóng gói xuất khẩu.",
+  "Complete cabinets or components, built to order or under private label, from engineering and samples to export packing.",
+  "Hệ tủ, cánh tủ, mặt ngăn kéo, thân tủ, khung", "Cabinet systems, doors, drawer fronts, boxes, frames"),
+ ("vanity", "Tủ lavabo", "Vanities",
+  "Tùy chỉnh kích thước, vật liệu, hoàn thiện và phương án đóng gói phục vụ từng thị trường.",
+  "Custom sizes, materials, finishes and packaging suited to each market.",
+  "Tủ độc lập, tủ đôi, sản phẩm tháo lắp", "Freestanding, double and ready-to-assemble vanities"),
+ ("casegoods", "Nội thất tủ kệ", "Case goods",
+  "Nội thất lưu trữ và sản phẩm điểm nhấn cho danh mục bán lẻ.",
+  "Storage and accent furniture for retail ranges.",
+  "Tủ đầu giường, tủ thấp, kệ TV, bàn console, tủ lưu trữ", "Nightstands, sideboards, TV stands, console tables, storage cabinets"),
+ ("bedliving", "Phòng ngủ và phòng khách", "Bed and living room",
+  "Bộ sưu tập phát triển theo quy cách, phối hợp vật liệu, phụ kiện và nguồn cung.",
+  "Collections developed to specification, with coordinated materials, hardware and sourcing.",
+  "Giường, sofa, ghế thư giãn, ghế điểm nhấn", "Beds, sofas, lounge chairs, accent chairs")]
 
 VALUES = [
  ("Lấy khách hàng làm trọng tâm", "Customer focus", "Thấu hiểu nhu cầu và phối hợp giải pháp phù hợp với mục tiêu thương mại của từng đối tác.", "We understand each partner's needs and shape solutions around their commercial goals."),
@@ -77,7 +80,7 @@ WHY = [
  ("Sản xuất đa quốc gia", "Multi-country production", "Ba cơ sở tại Việt Nam và Campuchia mang đến lựa chọn về công suất, sản phẩm và nguyên vật liệu.", "Three facilities in Vietnam and Cambodia give you options on capacity, products and materials."),
  ("Một đầu mối tích hợp", "One point of contact", "Kết nối yêu cầu, phát triển sản phẩm, sản xuất, kiểm tra và giao hàng qua một đầu mối.", "Requirements, development, production, inspection and delivery run through one contact."),
  ("Phát triển theo yêu cầu", "Built to your brief", "Phối hợp kỹ thuật, mẫu thử, hoàn thiện và đóng gói cho chương trình OEM/ODM.", "Engineering, samples, finishes and packaging coordinated for OEM/ODM programmes."),
- ("Đa dạng sản phẩm và vật liệu", "Broad range", "Kết hợp nội thất, cấu kiện và nguồn vật liệu ván phù hợp từng chương trình.", "Furniture, components and panel materials combined to suit each programme."),
+ ("Đa dạng sản phẩm và vật liệu", "Broad range", "Năm nhóm từ ván ép đến nội thất hoàn thiện, kết hợp phù hợp từng chương trình.", "Five groups, from plywood to finished furniture, combined to suit each programme."),
  ("Tối ưu tổng chi phí", "Optimised total cost", "Cân đối phương án sản xuất, vật liệu, đóng gói, kế hoạch container và chất lượng.", "Production, materials, packaging, container planning and quality considered together."),
  ("Kinh nghiệm cung ứng quốc tế", "International supply experience", "Điều phối chuẩn bị xuất khẩu, chứng từ và logistics theo điều kiện thương mại đã thống nhất.", "Export preparation, documents and logistics coordinated under the agreed terms.")]
 
@@ -111,11 +114,6 @@ MARKETS = [
  ("Châu Âu", "Europe", "Thị trường xuất khẩu và hợp tác thương mại.", "Export market and trade partnerships."),
  ("Mexico", "Mexico", "Thị trường đang phát triển cơ hội cung ứng ván và nguyên vật liệu.", "Developing market for panel and material supply.")]
 
-PROGRAMS = [
- ("kitchen", "Chương trình tủ bếp", "Kitchen cabinet programme", "Hệ tủ bếp, cánh tủ, mặt ngăn kéo, khung và cấu kiện; phối hợp phát triển kỹ thuật, mẫu, sản xuất và đóng gói xuất khẩu.", "Cabinet systems, doors, drawer fronts, frames and components, with engineering, samples, production and export packing."),
- ("vanity", "Bộ sưu tập tủ lavabo", "Vanity collections", "Tùy chỉnh kích thước, vật liệu và hoàn thiện; cấu hình tủ độc lập, tủ đôi và phương án đóng gói phục vụ thị trường.", "Custom sizes, materials and finishes in freestanding and double configurations, with packaging suited to the market."),
- ("panel", "Cung ứng ván và nguyên vật liệu", "Panel and material supply", "Mạng lưới sản xuất ván ép khu vực, tìm nguồn nguyên vật liệu theo quy cách, điều phối khối lượng và giao hàng quốc tế.", "Regional plywood production, materials sourced to specification, volume coordination and international delivery.")]
-
 SUSTAIN = [
  ("Quy cách và tuân thủ", "Specification and compliance", "Xác định yêu cầu vật liệu, nhãn, bao bì, chứng từ và các điểm kiểm tra theo sản phẩm và thị trường. Hồ sơ kiểm tra và chứng nhận phù hợp được trao đổi theo từng chương trình.", "Material, label, packaging, document and inspection requirements are defined by product and market. Test records and certification are discussed for each programme."),
  ("Truy xuất và khắc phục", "Traceability and correction", "Phối hợp hồ sơ nguyên vật liệu, điểm kiểm soát chất lượng và hành động khắc phục khi phát sinh vấn đề.", "Material records, quality checkpoints and corrective action are coordinated when an issue arises."),
@@ -141,8 +139,8 @@ def page(en):
     lines = lambda x: " ".join(f"<span>{q.strip()}.</span>" for q in x.split(".") if q.strip())   # mỗi câu một dòng
     num = lambda n: f"{n},000 m²" if en else f"{n}.000 m²"
     title = t("VHG Living Furniture | Sản xuất và chuỗi cung ứng nội thất toàn cầu", "VHG Living Furniture | Global furniture manufacturing and supply")
-    desc = t("Đối tác sản xuất và chuỗi cung ứng nội thất tại Việt Nam và Campuchia: tủ bếp, tủ lavabo, nội thất gia dụng, ván ép và cung ứng dự án, OEM/ODM.",
-             "Furniture manufacturing and supply chain partner in Vietnam and Cambodia: kitchen cabinets, vanities, home furniture, plywood and project supply, OEM/ODM.")
+    desc = t("Đối tác sản xuất và chuỗi cung ứng nội thất tại Việt Nam và Campuchia: ván ép, tủ bếp, tủ lavabo, nội thất tủ kệ, phòng ngủ và phòng khách, OEM/ODM.",
+             "Furniture manufacturing and supply chain partner in Vietnam and Cambodia: plywood, kitchen cabinets, vanities, case goods, bed and living room furniture, OEM/ODM.")
     return f'''<!DOCTYPE html>
 <html lang="{t("vi", "en")}">
 <head>
@@ -186,7 +184,7 @@ def page(en):
   {img("hero", t("Không gian bếp với hệ tủ và đảo bếp gỗ", "Kitchen with cabinetry and a wood island"), 2400, 1350, False)}
   <div class="panel"><div class="in">
     <h1>{lines(t("Một đối tác. Nhiều năng lực. Giải pháp toàn diện.", "One partner. Many capabilities. A complete solution."))}</h1>
-    <p>{t("Đối tác sản xuất và chuỗi cung ứng nội thất toàn cầu, kết nối nhà máy tại Việt Nam và Campuchia với các thị trường quốc tế.", "A global furniture manufacturing and supply chain partner, connecting factories in Vietnam and Cambodia with international markets.")}</p>
+    <p>{t("Ván ép, tủ bếp, tủ lavabo, nội thất tủ kệ, phòng ngủ và phòng khách, sản xuất tại Việt Nam và Campuchia cho thị trường quốc tế.", "Plywood, kitchen cabinets, vanities, case goods, bed and living room furniture, made in Vietnam and Cambodia for international markets.")}</p>
     <div class="cta"><a class="btn" href="#lien-he">{t("Yêu cầu báo giá", "Request a quote")}</a><a class="lnk" href="#san-pham">{t("Xem sản phẩm", "View products")}</a></div>
   </div></div>
 </section>
@@ -210,9 +208,9 @@ def page(en):
 
 <section class="sec flush" id="san-pham">
   <div class="wrap">
-    <h2 class="mid">{t("Sản phẩm và nguyên vật liệu", "Products and materials")}</h2>
-    <ul class="grid3 products">
-{each(PRODUCTS, lambda i, r: f'      <li>{img("product-" + r[0], p(r, 1), 1000, 880)}<h3>{p(r, 1)}</h3><p>{p(r, 3)}</p></li>')}
+    <h2 class="mid">{t("Năm nhóm sản phẩm", "Five product groups")}</h2>
+    <ul class="products">
+{each(PRODUCTS, lambda i, r: f'      <li id="sp-{r[0]}">{img("product-" + r[0], p(r, 1), 1000, 880)}<h3>{p(r, 1)}{"" if en else f"<small lang=en>{r[2]}</small>"}</h3><p>{p(r, 3)}</p><p class="range">{p(r, 5)}</p><a class="ask" href="#lien-he" data-product="{p(r, 1)}">{t("Báo giá", "Quote")} {p(r, 1).lower()}</a></li>')}
     </ul>
   </div>
 </section>
@@ -297,15 +295,6 @@ def page(en):
   </div>
 </section>
 
-<section class="sec flush">
-  <div class="wrap">
-    <h2 class="mid">{t("Chương trình cung ứng tiêu biểu", "Typical supply programmes")}</h2>
-    <ul class="grid3 products">
-{each(PROGRAMS, lambda i, r: f'      <li>{img("program-" + r[0], p(r, 1), 1000, 700)}<h3>{p(r, 1)}</h3><p>{p(r, 3)}</p></li>')}
-    </ul>
-  </div>
-</section>
-
 <section class="sec grey" id="dinh-huong">
   <div class="wrap">
     <h2 class="mid">{t("Định hướng phát triển", "Our direction")}</h2>
@@ -341,7 +330,7 @@ def page(en):
     <form id="rfq" data-to="{EMAIL}" data-subject="{t("Yêu cầu báo giá", "Quote request")}">
       <label for="f-name">{t("Họ và tên", "Full name")}<input id="f-name" name="name" autocomplete="name" required></label>
       <label for="f-company">{t("Công ty", "Company")}<input id="f-company" name="company" autocomplete="organization"></label>
-      <label for="f-product">{t("Sản phẩm quan tâm", "Product of interest")}<select id="f-product" name="product">{"".join(f"<option>{p(r, 1)}</option>" for r in PRODUCTS)}</select></label>
+      <label for="f-product">{t("Sản phẩm quan tâm", "Product of interest")}<select id="f-product" name="product">{"".join(f"<option>{p(r, 1)}</option>" for r in PRODUCTS)}<option>{t("Nhiều nhóm sản phẩm", "Several product groups")}</option></select></label>
       <label for="f-qty">{t("Số lượng dự kiến", "Expected quantity")}<input id="f-qty" name="qty"></label>
       <label for="f-market">{t("Thị trường mục tiêu", "Target market")}<input id="f-market" name="market"></label>
       <label for="f-time">{t("Thời gian giao hàng", "Delivery time")}<input id="f-time" name="time"></label>
@@ -358,6 +347,7 @@ def page(en):
     <div>
       <img src="assets/img/logo-vhg-lf.png" alt="VHG Living Furniture" width="305" height="129" loading="lazy">
       <p>{t("Đơn vị phát triển chuỗi cung ứng nội thất của VHG Group.", "The furniture supply chain unit of VHG Group.")}</p>
+      <ul class="fp">{"".join(f'<li><a href="#sp-{r[0]}">{p(r, 1)}</a></li>' for r in PRODUCTS)}</ul>
     </div>
     <div>
       <h2>{t("Liên hệ", "Contact")}</h2>
