@@ -106,9 +106,6 @@ small{font-size:15px;font-weight:500;color:var(--soft);margin-left:10px;white-sp
 .where{color:var(--soft);font-size:15px}
 .wide{margin:36px 0 48px}.wide img{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:var(--r)}
 .home{display:grid;grid-template-columns:1fr 1fr;gap:40px 60px}
-.stats.three{grid-template-columns:repeat(3,1fr);margin:8px 0 22px}
-.stats.three div{border-bottom:0;border-right:1px solid var(--line);justify-content:flex-start;padding:10px 8px}.stats.three div:last-child{border-right:0}
-.stats.three dt{font-size:15px}
 .equip{display:grid;gap:22px;align-content:start}
 h4{font-size:18px;color:var(--deep);margin-bottom:4px}
 .equip div{border-bottom:1px solid var(--line);padding-bottom:20px}.equip div:last-child{border:0}
@@ -186,7 +183,7 @@ form{padding:24px 20px}
 .totop{bottom:72px;right:16px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-figcaption{margin-top:8px}
+.wide img{object-position:50% 62%}
 .sub{font-size:clamp(23px,2.4vw,30px);line-height:1.25;color:var(--teal);margin-bottom:22px}.sub span{display:inline-block}
 .sub.mid+.lead{margin-top:-6px}
 #lien-he form{background:#fff}

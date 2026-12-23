@@ -113,10 +113,9 @@ OFFICES = [
  ("factory", "Văn phòng nhà máy Châu Đức", "Chau Duc factory office", "Lô 26, Khu công nghiệp Châu Đức, Việt Nam", "Lot 26, Chau Duc Industrial Park, Vietnam")]
 
 
-HOME = [("50", "Máy CNC", "CNC machines"), ("400+", "Lao động sản xuất", "Production workers"), ("100+", "Container mỗi tháng", "Containers per month")]
 EQUIP = [
  ("Gia công chính xác", "Precision machining", ["Hệ thống CNC và năng lực chế biến gỗ phục vụ các cấu kiện nội thất"], ["CNC systems and wood processing for furniture components"]),
- ("Sơn và hoàn thiện", "Painting and finishing", ["2 dây chuyền sơn treo", "4 làn sơn lót và sơn phủ độc lập", "2 dây chuyền phủ UV", "2 dây chuyền sơn pallet", "2 dây chuyền phun sơn"], ["2 hanging paint lines", "4 independent primer and topcoat lanes", "2 UV coating lines", "2 pallet paint lines", "2 spray lines"]),
+ ("Sơn và hoàn thiện", "Painting and finishing", ["Dây chuyền sơn treo", "Làn sơn lót và sơn phủ độc lập", "Dây chuyền phủ UV", "Dây chuyền sơn pallet", "Dây chuyền phun sơn"], ["Hanging paint lines", "Independent primer and topcoat lanes", "UV coating lines", "Pallet paint lines", "Spray lines"]),
  ("Lắp ráp và đóng gói", "Assembly and packing", ["Phối hợp hoàn thiện sản phẩm, lắp ráp, kiểm tra và đóng gói theo yêu cầu xuất khẩu"], ["Finishing, assembly, inspection and packing to export requirements"])]
 
 QC = [
@@ -264,13 +263,10 @@ def page(en):
     <ul class="plants">
 {each(FACTORIES, lambda i, f: f'      <li>{img("factory-" + f[0], f[1], 400, 464)}<h3>{f[1]}</h3><p class="where">{p(f, 2)}</p><dl><div><dt>{t("Sản phẩm", "Products")}</dt><dd>{p(f, 4)}</dd></div></dl><p>{p(f, 6)}</p></li>')}
     </ul>
-    <figure class="wide">{img("factory-cnc", t("Máy CNC gia công gỗ trong xưởng sản xuất", "CNC machine cutting wood in a workshop"), 2000, 1000)}<figcaption class="note">{t("Ảnh minh họa", "Illustrative image")}</figcaption></figure>
+    <figure class="wide">{img("factory-home-wide", t("Nhà máy VHG Home tại Khu công nghiệp Châu Đức", "VHG Home factory in Chau Duc Industrial Park"), 1000, 667)}</figure>
     <div class="home">
       <div>
-        <h3 class="h">{t("Năng lực nhà máy VHG Home", "VHG Home factory capacity")}</h3>
-        <dl class="stats three">
-{each(HOME, lambda i, s: f'          <div><dd>{s[0]}</dd><dt>{p(s, 1)}</dt></div>')}
-        </dl>
+        <h3 class="h">{t("Công nghệ tại nhà máy VHG Home", "Technology at the VHG Home factory")}</h3>
         <p>{t("LF phối hợp đội ngũ kỹ thuật và nhà máy để chuyển hóa yêu cầu sản phẩm thành phương án sản xuất. Từ bản vẽ, cấu kiện, vật liệu và phụ kiện đến mẫu, bề mặt hoàn thiện và đóng gói, từng bước được thống nhất với khách hàng trước khi triển khai.", "LF works with engineers and factories to turn product requirements into a production plan. Drawings, components, materials, hardware, samples, finishes and packaging are each agreed with the customer before the programme starts.")}</p>
       </div>
       <div class="equip">
