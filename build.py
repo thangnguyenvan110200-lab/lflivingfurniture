@@ -9,7 +9,7 @@ NAV = [("tong-quan", "Tổng quan", "Overview"), ("san-pham", "Sản phẩm", "P
        ("giai-phap", "Giải pháp", "Solutions"), ("quy-trinh", "Quy trình hợp tác", "How we work"),
        ("nang-luc", "Năng lực sản xuất", "Manufacturing"), ("chat-luong", "Quản trị chất lượng", "Quality"),
        ("thi-truong", "Thị trường và logistics", "Markets and logistics"),
-       ("dinh-huong", "Định hướng phát triển", "Direction"), ("lien-he", "Liên hệ", "Contact")]
+       ("van-phong", "Văn phòng và phòng trưng bày", "Offices and showroom"), ("dinh-huong", "Định hướng phát triển", "Direction"), ("lien-he", "Liên hệ", "Contact")]
 
 STATS = [("30+", "30+", "Năm nền tảng VHG Group", "Years of VHG Group foundation"),
          ("3", "3", "Cơ sở sản xuất", "Production facilities"),
@@ -54,19 +54,36 @@ PHILO = [
  ("Tinh gọn", "Lean", "Kết nối mạng lưới sản xuất và chuỗi cung ứng, giảm các khâu trung gian không cần thiết; tối ưu thời gian, nguồn lực và tiến độ.", "A connected production network and supply chain, with fewer unnecessary intermediaries and better use of time and resources."),
  ("Tối ưu chi phí", "Low cost", "Cân đối vật liệu, phương án sản xuất, đóng gói và vận chuyển nhằm tối ưu tổng chi phí, đồng thời duy trì chất lượng theo yêu cầu.", "Materials, production, packaging and freight balanced to optimise total cost while holding the required quality.")]
 
+# mã ảnh, tên vi, en, dẫn vi, en, danh sách (nhãn vi, nhãn en, nội dung vi, nội dung en)
 SOLUTIONS = [
  ("manufacturing", "Sản xuất và quản trị chất lượng", "Manufacturing and quality management",
-  "Phối hợp năng lực nhà máy chuyên tủ bếp, tủ lavabo và nội thất trong nhà; điều phối công suất cho chương trình bán lẻ và dự án; kiểm soát chất lượng từ nguyên vật liệu đến thành phẩm, theo yêu cầu của thị trường và khách hàng.",
-  "We coordinate factories specialised in kitchen cabinets, vanities and indoor furniture, allocate capacity for retail and project programmes, and control quality from raw material to finished goods to market and customer requirements."),
+  "Phối hợp năng lực nhà máy và kiểm soát chất lượng theo yêu cầu của thị trường và khách hàng.",
+  "Factory capacity and quality control, coordinated to market and customer requirements.", [
+  ("Nhà máy chuyên biệt", "Specialised factories", "Tủ bếp, tủ lavabo và nội thất trong nhà.", "Kitchen cabinets, bathroom vanities and home furniture."),
+  ("Công suất ổn định", "Stable capacity", "Đáp ứng đơn hàng số lượng lớn cho chuỗi bán lẻ và dự án.", "High-volume orders for retail chains and projects."),
+  ("Kiểm soát chặt chẽ", "Strict control", "Từ nguyên vật liệu đến kiểm tra thành phẩm.", "From raw material to final inspection."),
+  ("Tiêu chuẩn xuất khẩu", "Export standards", "Phục vụ thị trường Hoa Kỳ, châu Âu và quốc tế.", "For the US, European and other international markets.")]),
  ("oem", "OEM/ODM và phát triển sản phẩm theo yêu cầu", "OEM/ODM and custom development",
-  "Hỗ trợ thiết kế, kỹ thuật, tùy chỉnh kích thước, vật liệu, bề mặt hoàn thiện và đóng gói. LF phối hợp đánh giá tính khả thi, báo giá, phát triển mẫu và xác nhận mẫu chuẩn trước khi sản xuất.",
-  "Support with design, engineering, and custom sizes, materials, finishes and packaging. LF coordinates feasibility review, quotation, sampling and approval of the master sample before production."),
+  "Đồng hành từ ý tưởng đến mẫu chuẩn: đánh giá tính khả thi, báo giá, phát triển mẫu và xác nhận mẫu trước khi sản xuất.",
+  "From idea to master sample: feasibility review, quotation, sampling and sample approval before production.", [
+  ("Dịch vụ OEM/ODM trọn gói", "Full-service OEM/ODM", "Từ thiết kế, kỹ thuật đến sản xuất.", "From design and engineering to production."),
+  ("Đội ngũ thiết kế và kỹ thuật nội bộ", "In-house design and engineering", "Phối hợp trực tiếp với khách hàng và nhà máy.", "Working directly with customers and factories."),
+  ("Tùy chỉnh theo yêu cầu", "Custom options", "Kích thước, vật liệu, bề mặt hoàn thiện và đóng gói.", "Sizes, materials, finishes and packaging."),
+  ("Làm mẫu nhanh", "Fast prototyping", "Phát triển mẫu để thử nghiệm thị trường.", "Samples for market testing.")]),
  ("project", "Cung ứng dự án và nguyên vật liệu", "Project and material supply",
-  "Cung ứng hệ thống tủ bếp, tủ lavabo và các cấu kiện cho dự án nhà ở, lưu trú và công trình. Mạng lưới nguồn cung hỗ trợ ván ép, MDF, ván dăm, cấu kiện thân tủ và các yêu cầu nguyên vật liệu theo quy cách.",
-  "Kitchen cabinet systems, vanities and components for residential, hospitality and construction projects. Our sourcing network covers plywood, MDF, particleboard, cabinet box components and materials to specification."),
+  "Giải pháp cung ứng trọn gói cho dự án nhà ở, lưu trú và công trình.",
+  "Turnkey supply for residential, hospitality and construction projects.", [
+  ("Hệ tủ cho dự án lớn", "Large-scale cabinetry", "Hệ thống tủ bếp, tủ lavabo và các cấu kiện.", "Kitchen cabinet and vanity systems with components."),
+  ("Nguồn nguyên vật liệu", "Material sourcing", "Ván ép, ván dăm (PB), MDF và cấu kiện thân tủ theo quy cách.", "Plywood, particleboard (PB), MDF and cabinet box components to specification."),
+  ("Tối ưu chi phí", "Cost optimisation", "Lợi thế thu mua số lượng lớn.", "Bulk procurement advantages.")]),
  ("logistics", "Logistics và xuất khẩu", "Logistics and export",
-  "Phối hợp vận chuyển, gom hàng, tối ưu container, chứng từ, nhãn hàng, thủ tục xuất khẩu và giao hàng quốc tế. Phương án FOB, CIF, DDP và DAP được trao đổi theo điều kiện thương mại đã thống nhất.",
-  "Freight, consolidation, container optimisation, documents, labelling, export procedures and international delivery. FOB, CIF, DDP and DAP options are discussed under the agreed commercial terms.")]
+  "Phối hợp vận chuyển, thủ tục xuất khẩu và giao hàng quốc tế.",
+  "Freight, export procedures and international delivery, coordinated together.", [
+  ("Điều kiện giao hàng", "Delivery terms", "Hỗ trợ FOB, CIF, DDP và DAP.", "FOB, CIF, DDP and DAP supported."),
+  ("Gom hàng và tối ưu container", "Consolidation", "Sắp xếp đơn hàng, lập kế hoạch đóng container.", "Order consolidation and container optimisation."),
+  ("Chứng từ và tuân thủ", "Documents and compliance", "Hỗ trợ chứng từ, nhãn hàng và yêu cầu tuân thủ.", "Support with documentation, labelling and compliance."),
+  ("Kinh nghiệm thị trường Hoa Kỳ", "US market experience", "Thủ tục nhập khẩu, hải quan và yêu cầu của nhà bán lẻ.", "Import, customs and retailer requirements.")])]
+
 
 STEPS = [
  ("Tiếp nhận và đánh giá khả thi", "Enquiry and feasibility", "Xác nhận bản vẽ, quy cách, số lượng, giá mục tiêu và yêu cầu thị trường.", "Confirm drawings, specifications, quantities, target price and market requirements."),
@@ -82,18 +99,26 @@ WHY = [
  ("Phát triển theo yêu cầu", "Built to your brief", "Phối hợp kỹ thuật, mẫu thử, hoàn thiện và đóng gói cho chương trình OEM/ODM.", "Engineering, samples, finishes and packaging coordinated for OEM/ODM programmes."),
  ("Đa dạng sản phẩm và vật liệu", "Broad range", "Năm nhóm từ ván ép đến nội thất hoàn thiện, kết hợp phù hợp từng chương trình.", "Five groups, from plywood to finished furniture, combined to suit each programme."),
  ("Tối ưu tổng chi phí", "Optimised total cost", "Cân đối phương án sản xuất, vật liệu, đóng gói, kế hoạch container và chất lượng.", "Production, materials, packaging, container planning and quality considered together."),
- ("Kinh nghiệm cung ứng quốc tế", "International supply experience", "Điều phối chuẩn bị xuất khẩu, chứng từ và logistics theo điều kiện thương mại đã thống nhất.", "Export preparation, documents and logistics coordinated under the agreed terms.")]
+ ("Kinh nghiệm cung ứng quốc tế", "International supply experience", "Am hiểu thủ tục nhập khẩu, hải quan Hoa Kỳ và yêu cầu của nhà bán lẻ; điều phối chứng từ và logistics theo điều kiện thương mại đã thống nhất.", "Familiar with US import, customs and retailer requirements, with documents and logistics coordinated under the agreed terms.")]
 
+# ảnh, tên, nơi vi, en, sản phẩm vi, en, nghìn m², lao động, container/tháng, mô tả vi, en
 FACTORIES = [
- (40, "VHG Home", "Khu công nghiệp Châu Đức, Việt Nam", "Chau Duc Industrial Park, Vietnam",
+ ("home", "VHG Home", "Khu công nghiệp Châu Đức, Việt Nam", "Chau Duc Industrial Park, Vietnam", "Nội thất và tủ bếp", "Furniture and kitchen cabinets", 40, "400+", "100+",
   "Nhà máy chủ lực, tập trung vào tủ bếp, tủ lavabo và đồ nội thất gia dụng. Quy trình tích hợp từ gia công, sơn hoàn thiện đến lắp ráp và đóng gói.",
   "Our main factory, focused on kitchen cabinets, vanities and home furniture, with machining, finishing, assembly and packing on one site."),
- (33, "VHG Cambodia", "Campuchia", "Cambodia",
-  "Sản xuất nội thất và tủ bếp bổ trợ cho mạng lưới đa quốc gia, tăng khả năng lựa chọn phương án sản xuất theo từng chương trình.",
-  "Furniture and kitchen cabinet production that complements the network and widens the production options for each programme."),
- (14, "VHG Plywood Cambodia", "Campuchia", "Cambodia",
-  "Sản xuất ván ép và cung ứng nguyên vật liệu cho nhà sản xuất nội thất, các chương trình tủ bếp và ứng dụng phù hợp yêu cầu kỹ thuật.",
-  "Plywood production and material supply for furniture makers, kitchen cabinet programmes and other suitable applications.")]
+ ("cambodia", "VHG Cambodia", "Campuchia", "Cambodia", "Nội thất và tủ bếp", "Furniture and kitchen cabinets", 33, "760+", "100+",
+  "Bổ trợ cho mạng lưới đa quốc gia, tăng khả năng lựa chọn phương án sản xuất theo từng chương trình.",
+  "Complements the multi-country network and widens the production options for each programme."),
+ ("plywood", "VHG Plywood Cambodia", "Campuchia", "Cambodia", "Ván ép", "Plywood", 14, "180+", "100+",
+  "Cung ứng nguyên vật liệu cho nhà sản xuất nội thất, các chương trình tủ bếp và ứng dụng phù hợp yêu cầu kỹ thuật.",
+  "Material supply for furniture makers, kitchen cabinet programmes and other suitable applications.")]
+
+OFFICES = [
+ ("hanoi", "Trụ sở chính Hà Nội", "Hanoi head office", "Tầng 12, Century Tower, 458 Minh Khai, phường Vĩnh Tuy, Hà Nội", "12th Floor, Century Tower, 458 Minh Khai, Vinh Tuy Ward, Hanoi, Vietnam"),
+ ("hcm", "Văn phòng TP. Hồ Chí Minh", "Ho Chi Minh City office", "Tầng 8, VRG Building, 177 Hai Bà Trưng, phường Xuân Hòa, TP. Hồ Chí Minh", "8th Floor, VRG Building, 177 Hai Ba Trung, Xuan Hoa Ward, Ho Chi Minh City, Vietnam"),
+ ("showroom", "Phòng trưng bày TP. Hồ Chí Minh", "Ho Chi Minh City showroom", "22/166B, hẻm 210, đường số 11, phường Thủ Đức, TP. Hồ Chí Minh", "22/166B, Alley 210, Street No. 11, Thu Duc Ward, Ho Chi Minh City, Vietnam"),
+ ("factory", "Văn phòng nhà máy Châu Đức", "Chau Duc factory office", "Lô 26, Khu công nghiệp Châu Đức, Việt Nam", "Lot 26, Chau Duc Industrial Park, Vietnam")]
+
 
 HOME = [("50", "Máy CNC", "CNC machines"), ("400+", "Lao động sản xuất", "Production workers"), ("100+", "Container mỗi tháng", "Containers per month")]
 EQUIP = [
@@ -192,7 +217,7 @@ def page(en):
 <section class="sec" id="tong-quan">
   <div class="wrap overview">
     <div>
-      <h2>{t("Tổng quan", "Overview")}</h2>
+      <h2>{t("Đối tác sản xuất và chuỗi cung ứng nội thất toàn cầu", "A global furniture manufacturing and supply chain partner")}</h2>
       <p>{t("Thành lập năm 2020, VHG Living Furniture (LF) là đơn vị phát triển chuỗi cung ứng nội thất của VHG Group, kế thừa nền tảng thương mại quốc tế của Tập đoàn từ năm 1993.", "Founded in 2020, VHG Living Furniture (LF) is the furniture supply chain unit of VHG Group, building on the Group's international trading foundation since 1993.")}</p>
       <p>{t("Chúng tôi kết nối nhà bán lẻ, nhà nhập khẩu, nhà phân phối và thương hiệu quốc tế với mạng lưới sản xuất tại Việt Nam và Campuchia.", "We connect international retailers, importers, distributors and brands with a production network in Vietnam and Cambodia.")}</p>
       <p>{t("Thay vì chỉ cung ứng từng sản phẩm riêng lẻ, LF phối hợp chuyên môn kinh doanh, kỹ thuật, phát triển sản phẩm, tìm nguồn cung, quản lý sản xuất, chất lượng và logistics. Khách hàng tiếp cận nhiều năng lực sản xuất thông qua một đầu mối, phù hợp quy cách, khối lượng và mục tiêu thương mại.", "Rather than supplying single products, LF brings together sales, engineering, product development, sourcing, production management, quality and logistics. Customers reach several production capabilities through one contact, matched to their specification, volume and commercial goals.")}</p>
@@ -208,7 +233,7 @@ def page(en):
 
 <section class="sec flush" id="san-pham">
   <div class="wrap">
-    <h2 class="mid">{t("Năm nhóm sản phẩm", "Five product groups")}</h2>
+    <h2 class="mid">{t("Năm nhóm sản phẩm, một đầu mối cung ứng", "Five product groups, one point of supply")}</h2>
     <ul class="products">
 {each(PRODUCTS, lambda i, r: f'      <li id="sp-{r[0]}">{img("product-" + r[0], p(r, 1), 1000, 880)}<h3>{p(r, 1)}{"" if en else f"<small lang=en>{r[2]}</small>"}</h3><p>{p(r, 3)}</p><p class="range">{p(r, 5)}</p><a class="ask" href="#lien-he" data-product="{p(r, 1)}">{t("Báo giá", "Quote")} {p(r, 1).lower()}</a></li>')}
     </ul>
@@ -217,7 +242,7 @@ def page(en):
 
 <section class="sec grey">
   <div class="wrap">
-    <h2 class="mid">{t("Thế mạnh", "Why choose LF")}</h2>
+    <h2 class="mid">{t("Một đầu mối hợp tác, sáu thế mạnh", "One point of contact, six strengths")}</h2>
     <ul class="grid3 plain">
 {each(WHY, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
     </ul>
@@ -226,13 +251,13 @@ def page(en):
 
 <section class="sec" id="giai-phap">
   <div class="wrap">
-    <h2 class="mid">{t("Bốn nhóm giải pháp kinh doanh", "Four business solutions")}</h2>
-    <p class="lead">{t("Từ yêu cầu đầu tiên đến lô hàng hoàn thiện, năng lực kỹ thuật, sản xuất, chất lượng và logistics được phối hợp theo từng chương trình.", "From the first enquiry to the finished shipment, engineering, production, quality and logistics are coordinated for each programme.")}</p>
+    <h2 class="mid">{t("Từ yêu cầu đầu tiên đến lô hàng hoàn thiện", "From first enquiry to finished shipment")}</h2>
+    <p class="lead">{t("Năng lực kỹ thuật, sản xuất, chất lượng và logistics được phối hợp theo từng chương trình.", "Engineering, production, quality and logistics are coordinated for each programme.")}</p>
     <div class="tabs">
       <div class="tablist" role="tablist" aria-label="{t("Giải pháp", "Solutions")}">
 {each(SOLUTIONS, lambda i, r: f'        <button role="tab" id="tab{i}" aria-controls="pane{i}" aria-selected="{str(i == 0).lower()}"{"" if i == 0 else " tabindex=-1"}>{p(r, 1)}</button>')}
       </div>
-{each(SOLUTIONS, lambda i, r: f'      <div class="pane" role="tabpanel" id="pane{i}" aria-labelledby="tab{i}"{"" if i == 0 else " hidden"}>{img("solution-" + r[0], p(r, 1), 1400, 1000)}<p>{p(r, 3)}</p></div>')}
+{each(SOLUTIONS, lambda i, r: f'      <div class="pane" role="tabpanel" id="pane{i}" aria-labelledby="tab{i}"{"" if i == 0 else " hidden"}>{img("solution-" + r[0], p(r, 1), 1400, 1000)}<p>{p(r, 3)}</p><ul class="pts">' + "".join(f"<li><b>{p(x, 0)}</b> {p(x, 2)}</li>" for x in r[5]) + '</ul></div>')}
     </div>
   </div>
 </section>
@@ -250,10 +275,10 @@ def page(en):
   <div class="wrap">
     <h2 class="mid">{lines(t("Ba cơ sở. Một mạng lưới tích hợp.", "Three facilities. One integrated network."))}</h2>
     <p class="lead">{t("Các cơ sở tại Việt Nam và Campuchia bổ trợ nhau về năng lực sản xuất, danh mục sản phẩm và nguồn nguyên vật liệu.", "Our sites in Vietnam and Cambodia complement each other in capacity, product range and material supply.")}</p>
-    <ul class="sites">
-{each(FACTORIES, lambda i, f: f'      <li><div class="area" style="--w:{f[0] / 40 * 100:.1f}%"><b>{num(f[0])}</b></div><div><h3>{f[1]}</h3><p class="where">{p(f, 2)}</p></div><p>{p(f, 4)}</p></li>')}
+    <ul class="plants">
+{each(FACTORIES, lambda i, f: f'      <li>{img("factory-" + f[0], f[1], 400, 464)}<h3>{f[1]}</h3><p class="where">{p(f, 2)}</p><dl><div><dt>{t("Sản phẩm", "Products")}</dt><dd>{p(f, 4)}</dd></div><div><dt>{t("Diện tích", "Area")}</dt><dd>{num(f[6])}</dd></div><div><dt>{t("Lao động", "Workers")}</dt><dd>{f[7]}</dd></div><div><dt>{t("Công suất", "Capacity")}</dt><dd>{f[8]} {t("container/tháng", "containers/month")}</dd></div></dl><p>{p(f, 9)}</p></li>')}
     </ul>
-    <figure class="wide">{img("factory-cnc", t("Máy CNC gia công gỗ trong xưởng sản xuất", "CNC machine cutting wood in a workshop"), 2000, 1000)}</figure>
+    <figure class="wide">{img("factory-cnc", t("Máy CNC gia công gỗ trong xưởng sản xuất", "CNC machine cutting wood in a workshop"), 2000, 1000)}<figcaption class="note">{t("Ảnh minh họa", "Illustrative image")}</figcaption></figure>
     <div class="home">
       <div>
         <h3 class="h">{t("Năng lực nhà máy VHG Home", "VHG Home factory capacity")}</h3>
@@ -295,14 +320,25 @@ def page(en):
   </div>
 </section>
 
+<section class="sec flush" id="van-phong">
+  <div class="wrap">
+    <h2 class="mid">{t("Đội ngũ tại chỗ, gần nhà máy và khách hàng", "A local team, close to factories and customers")}</h2>
+    <p class="lead">{t("Khách hàng có thể xem mẫu tại phòng trưng bày TP. Hồ Chí Minh và làm việc trực tiếp tại văn phòng nhà máy.", "Customers can view samples at our Ho Chi Minh City showroom and work with us directly at the factory office.")}</p>
+    <ul class="offices">
+{each(OFFICES, lambda i, r: f'      <li>{img("office-" + r[0], p(r, 1), 320, 310)}<h3>{p(r, 1)}</h3><p>{p(r, 3)}</p></li>')}
+    </ul>
+    <p class="mid"><a class="btn dark" href="#lien-he" data-product="{t("Đặt lịch xem phòng trưng bày", "Showroom visit")}">{t("Đặt lịch xem phòng trưng bày", "Book a showroom visit")}</a></p>
+  </div>
+</section>
+
 <section class="sec grey" id="dinh-huong">
   <div class="wrap">
     <h2 class="mid">{t("Định hướng phát triển", "Our direction")}</h2>
     <p class="lead">{t("Phát huy mạng lưới sản xuất tại Việt Nam và Campuchia, phát triển ngành hàng nội thất chiến lược, mở rộng nguồn nguyên vật liệu và nâng cao năng lực phát triển sản phẩm, quản lý chất lượng và cung ứng quốc tế.", "Build on the production network in Vietnam and Cambodia, grow strategic furniture categories, widen material sourcing, and strengthen product development, quality management and international supply.")}</p>
     <figure class="wide">{img("direction", t("Phòng khách với sofa và bàn trà gỗ", "Living room with a sofa and wood coffee tables"), 2000, 860)}</figure>
     <div class="two">
-      <div><h3 class="h">{t("Tầm nhìn", "Vision")}</h3><p>{t("Trở thành đối tác chiến lược đáng tin cậy trong chuỗi cung ứng nội thất toàn cầu, phát huy năng lực sản xuất khu vực Đông Nam Á và kiến tạo quan hệ hợp tác quốc tế dài hạn.", "To be a trusted strategic partner in the global furniture supply chain, drawing on Southeast Asian manufacturing and building long-term international partnerships.")}</p></div>
-      <div><h3 class="h">{t("Sứ mệnh", "Mission")}</h3><p>{t("Mang đến giá trị lâu dài cho khách hàng nội thất thông qua phát triển sản phẩm, sản xuất cạnh tranh, quản trị chất lượng và giải pháp cung ứng linh hoạt.", "To bring lasting value to furniture customers through product development, competitive manufacturing, quality management and flexible supply solutions.")}</p></div>
+      <div><h3 class="h">{t("Tầm nhìn", "Vision")}</h3><p>{t("Trở thành đối tác chiến lược đáng tin cậy trong chuỗi cung ứng nội thất toàn cầu, phát huy năng lực sản xuất khu vực Đông Nam Á và kiến tạo quan hệ hợp tác quốc tế dài hạn.", "To be a trusted strategic partner in the global furniture supply chain, drawing on Southeast Asian manufacturing and building long-term international partnerships.")}</p><p class="say">{t("Đồng hành cùng đối tác toàn cầu, nâng tầm năng lực sản xuất Việt Nam.", "Partnering with global allies, empowering Vietnamese manufacturing capabilities.")}</p></div>
+      <div><h3 class="h">{t("Sứ mệnh", "Mission")}</h3><p>{t("Mang đến giá trị lâu dài cho khách hàng nội thất thông qua phát triển sản phẩm, sản xuất cạnh tranh, quản trị chất lượng và giải pháp cung ứng linh hoạt.", "To bring lasting value to furniture customers through product development, competitive manufacturing, quality management and flexible supply solutions.")}</p><p class="say">{t("VHG thúc đẩy thương mại toàn cầu thông qua sự tích hợp.", "VHG exists to empower global trade through integration.")}</p></div>
     </div>
     <ul class="philo">
 {each(PHILO, lambda i, r: f'      <li><h3>{p(r, 0)}</h3><p>{p(r, 2)}</p></li>')}
@@ -330,7 +366,7 @@ def page(en):
     <form id="rfq" data-to="{EMAIL}" data-subject="{t("Yêu cầu báo giá", "Quote request")}">
       <label for="f-name">{t("Họ và tên", "Full name")}<input id="f-name" name="name" autocomplete="name" required></label>
       <label for="f-company">{t("Công ty", "Company")}<input id="f-company" name="company" autocomplete="organization"></label>
-      <label for="f-product">{t("Sản phẩm quan tâm", "Product of interest")}<select id="f-product" name="product">{"".join(f"<option>{p(r, 1)}</option>" for r in PRODUCTS)}<option>{t("Nhiều nhóm sản phẩm", "Several product groups")}</option></select></label>
+      <label for="f-product">{t("Sản phẩm quan tâm", "Product of interest")}<select id="f-product" name="product">{"".join(f"<option>{p(r, 1)}</option>" for r in PRODUCTS)}<option>{t("Nhiều nhóm sản phẩm", "Several product groups")}</option><option>{t("Đặt lịch xem phòng trưng bày", "Showroom visit")}</option></select></label>
       <label for="f-qty">{t("Số lượng dự kiến", "Expected quantity")}<input id="f-qty" name="qty"></label>
       <label for="f-market">{t("Thị trường mục tiêu", "Target market")}<input id="f-market" name="market"></label>
       <label for="f-time">{t("Thời gian giao hàng", "Delivery time")}<input id="f-time" name="time"></label>
@@ -352,13 +388,13 @@ def page(en):
     <div>
       <h2>{t("Liên hệ", "Contact")}</h2>
       <p>Email: <a href="mailto:{EMAIL}">{EMAIL}</a><br>{t("Điện thoại", "Phone")}: <a href="tel:{TEL}">{PHONE}</a><br>Website: <a href="{t("https://www.vhg.vn/vi/living-furniture", "https://www.vhg.vn")}">www.vhg.vn</a></p>
-      <p>{t("Mạng lưới: Hà Nội, TP. Hồ Chí Minh, Châu Đức, Campuchia và California", "Network: Hanoi, Ho Chi Minh City, Chau Duc, Cambodia and California")}</p>
+      <p>{t("Việt Nam", "Vietnam")}: <a href="#van-phong">{t("Hà Nội, TP. Hồ Chí Minh, Châu Đức", "Hanoi, Ho Chi Minh City, Chau Duc")}</a><br>{t("Hoa Kỳ", "United States")}: 401 S. Figueroa Street, Wilmington, CA 90744</p>
     </div>
     <nav aria-label="{t("Liên kết nhanh", "Quick links")}">
       <h2>{t("Liên kết nhanh", "Quick links")}</h2>
-      <ul>{"".join(f'<li><a href="#{n[0]}">{p(n, 1)}</a></li>' for n in NAV[:8])}</ul>
+      <ul>{"".join(f'<li><a href="#{n[0]}">{p(n, 1)}</a></li>' for n in NAV[:-1])}</ul>
     </nav>
-    <p class="legal">© 2026 VHG Living Furniture. {t("Hình ảnh trên trang mang tính minh họa.", "Images on this site are illustrative.")}</p>
+    <p class="legal">© 2026 VHG Living Furniture. {t("Ảnh ba cơ sở sản xuất và bốn địa điểm văn phòng là ảnh thật; các ảnh khác mang tính minh họa.", "Photos of our three facilities and four office locations are genuine; other images are illustrative.")}</p>
   </div>
 </footer>
 <div class="dock"><a href="tel:{TEL}">{ICON["phone"]}{t("Gọi điện", "Call")}</a><a href="mailto:{EMAIL}">{ICON["mail"]}Email</a></div>

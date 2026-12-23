@@ -1,7 +1,8 @@
 # Nguồn ảnh
 
 Ảnh lấy từ [Unsplash](https://unsplash.com) theo [Unsplash License](https://unsplash.com/license): được dùng thương mại, không bắt buộc ghi nguồn.
-Đây là **ảnh minh họa**, không phải sản phẩm hay nhà máy của VHG. Khi có ảnh thật, thay file cùng tên trong `assets/img/`.
+`factory-home`, `factory-cambodia`, `factory-plywood` và các file `office-*` là **ảnh thật của VHG**, cắt từ slide giới thiệu LF; nên thay bằng ảnh gốc nét hơn.
+Các ảnh trong bảng dưới là **ảnh minh họa**, không phải sản phẩm hay nhà máy của VHG. Khi có ảnh thật, thay file cùng tên trong `assets/img/`.
 Logo: website chính thức VHG Living Furniture (vhg.vn). Phông chữ Montserrat: SIL Open Font License.
 
 | File | Tác giả | Ảnh gốc |
